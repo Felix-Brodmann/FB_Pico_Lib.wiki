@@ -1,14 +1,14 @@
 The **Pico_and_LED** library owns five functions. These functions help with controlling a external **LED** with the **Raspberry Pi Pico**.
 ## Functions
-`Pico_and_LED(int GPIO_Pin)`
+[`Pico_and_LED(int GPIO_Pin)`](https://github.com/Felix-Brodmann/FB_Pico_Lib/wiki/Pico-and-LED/_edit#pico_and_ledint-gpio_pin)
 
-`int turn_LED_on()`
+[`int turn_LED_on()`](https://github.com/Felix-Brodmann/FB_Pico_Lib/wiki/Pico-and-LED/_edit#turn_led_on)
 
-`int turn_LED_off()`
+[`int turn_LED_off()`](https://github.com/Felix-Brodmann/FB_Pico_Lib/wiki/Pico-and-LED/_edit#turn_led_off)
 
-`int get_LED_state()`
+[`int get_LED_state()`](https://github.com/Felix-Brodmann/FB_Pico_Lib/wiki/Pico-and-LED/_edit#get_led_state)
 
-`int let_LED_blink(float frequency, int stop)`
+[`int let_LED_blink(float frequency, int stop)`](https://github.com/Felix-Brodmann/FB_Pico_Lib/wiki/Pico-and-LED/_edit#let_led_blinkfloat-frequency-int-stop)
 
 ## Description
 
@@ -41,6 +41,17 @@ Turning a LED off.
 **returns:**  
 `-1`		= GPIO_Pin is not between 0 and 28.  
 `0`		= Function succeeded.
+
+***
+### get_LED_state()
+	
+**explanation:**  
+Getting the state of a LED object.
+
+**returns:**  
+`-1`		= GPIO_Pin is not between 0 and 28.  
+`0`		= LED is on.  
+`1`		= LED is off.
 
 ***
 
