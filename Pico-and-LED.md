@@ -61,8 +61,8 @@ Getting the state of a LED object.
 Let a LED blink.
 
 **variables:**  
-`frequency`	= The frequency in hertz in which the LED should blink in.
-`stop`	= The number after how many blinks the loop should stop. If it is "-1" the LED will blink forever.
+`frequency`	= The frequency in hertz in which the LED should blink in.  
+`stop`	= The number after how many blinks the loop should stop. If it is "-1" the LED will blink forever.  
 
 
 **returns:**  
