@@ -58,7 +58,11 @@ Getting the state of a LED object.
 ### let_LED_blink(float frequency, int stop)
 	
 **explanation:**  
-Let a LED blink.  
+Let a LED blink.
+
+**variables:**  
+`frequency`	= The frequency in Hz, in which the LED should blink.
+`stop`	= The value indicates how often the LED should blink
 
 **returns:**  
 `-3`		= The stop value is 0 or lower then -1.  
